@@ -6,7 +6,7 @@ dist:
   name: otelcol-slim
   description: slim otelc binary
   output_path: ./output
-  build_tags: "remove_all_sd"
+  # build_tags: "remove_all_sd"
 
 extensions:
   - gomod: go.opentelemetry.io/collector/extension/zpagesextension v0.166.0
@@ -42,9 +42,9 @@ providers:
   - gomod: go.opentelemetry.io/collector/confmap/provider/fileprovider v1.72.0
   - gomod: go.opentelemetry.io/collector/confmap/provider/yamlprovider v1.72.0
 
-# replaces:
-#   # Replaced because of hard dependencies to kubernetes
-#   - github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver => github.com/litetex-oss/opentelemetry-collector-contrib-slim/receiver/prometheusreceiver v0.165.0
-#   # Replaced because of hard dependencies to kubernetes / other service providers
-#   # Not so small alternative: "remove_all_sd" build flag
-#   - github.com/prometheus/prometheus => github.com/litetex-oss/prometheus-slim v0.315.1
+replaces:
+  # Replaced because of hard dependencies to kubernetes
+  - github.com/open-telemetry/opentelemetry-collector-contrib/receiver/prometheusreceiver => github.com/litetex-oss/opentelemetry-collector-contrib-slim/receiver/prometheusreceiver v0.166.0
+  # Replaced because of hard dependencies to kubernetes / other service providers
+  # Not so small alternative: "remove_all_sd" build flag
+  - github.com/prometheus/prometheus => github.com/litetex-oss/prometheus-slim v0.316.0
