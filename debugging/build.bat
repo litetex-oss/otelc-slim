@@ -1,0 +1,1 @@
+docker run --rm --network=host --name otelc-builder -v %cd%/config.yml:/build/config.yml -v %cd%/output:/build/otelcol-dev otel/opentelemetry-collector-builder:latest --verbose --config=/build/config.yml
