@@ -2,7 +2,7 @@
 
 # Super slim minimal OSS only OpenTelemetry collector distribution
 
-Builds a very slim version of opentelemetry collector
+without Kubernetes, AWS/Azure/Google S3 or API servers that nobody uses anyway
 
 Incorporates:
 * [opentelemetry-collector-contrib-slim](https://github.com/litetex-oss/opentelemetry-collector-contrib-slim)
