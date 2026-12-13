@@ -8,7 +8,8 @@
     {
       "description": "Group opentelemetry stable",
       "matchPackagePatterns": [
-        "^go.opentelemetry.io/collector/confmap/provider"
+        "^go.opentelemetry.io/collector/confmap/provider",
+        "^go.opentelemetry.io/collector/receiver/otlpreceiver"
       ],
       "datasources": [
         "go"
@@ -16,7 +17,17 @@
       "groupName": "opentelemetry-stable"
     },
     {
-      "description": "Group opentelemetry development",
+      "description": "Group opentelemetry contrib stable",
+      "matchPackagePatterns": [
+        "^github.com/open-telemetry/opentelemetry-collector-contrib/processor/transformprocessor"
+      ],
+      "datasources": [
+        "go"
+      ],
+      "groupName": "opentelemetry-contrib-stable"
+    },
+    {
+      "description": "Group opentelemetry contrib development",
       "matchPackagePatterns": [
         "^go.opentelemetry.io/collector/extension",
         "^go.opentelemetry.io/collector/exporter",
@@ -30,7 +41,7 @@
         "go",
         "docker"
       ],
-      "groupName": "opentelemetry-development"
+      "groupName": "opentelemetry-contrib-development"
     },
     {
       "description": "Static changelogs for collector",
